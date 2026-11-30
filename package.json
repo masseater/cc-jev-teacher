@@ -8,7 +8,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
     "@typesafe-ai/sdk": "0.7.0",
-    "cc-hooks-ts": "2.1.281",
+    "cc-hooks-ts": "2.1.332",
     "ignore": "7.0.17",
     "textlint-rule-ux-writing-dead-cliche": "^0.22.0",
     "tree-sitter-go": "0.25.0",
