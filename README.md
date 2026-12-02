@@ -1,5 +1,7 @@
 # cc-jev-teacher
 
+> **Moved.** Both plugins now live in [masseater/skills](https://github.com/masseater/skills) (`plugins/cc-jev-teacher`, `plugins/cc-jev-pruner`). Install them with `claude plugin marketplace add masseater/skills` and `claude plugin install cc-jev-teacher@masseater` / `cc-jev-pruner@masseater`. This repository is archived.
+
 **Two Claude Code plugins: one sends Claude back to work until the job is actually done, the other keeps its context small.**
 
 [![CI](https://github.com/masseater/cc-jev-teacher/actions/workflows/ci.yml/badge.svg)](https://github.com/masseater/cc-jev-teacher/actions/workflows/ci.yml)
